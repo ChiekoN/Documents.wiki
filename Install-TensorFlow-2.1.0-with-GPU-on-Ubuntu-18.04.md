@@ -122,9 +122,6 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> import tensorflow as tf
 >>> tf.__version__
 '2.1.0'
->>> tf.test.is_gpu_available()
-.
-.
-.
-True
+>>> tf.config.list_physical_devices('GPU')
+[PhysicalDevice(name='/physical_device:GPU:0', device_type='GPU')]
 ```
