@@ -1,5 +1,3 @@
-# My document
-
 ### Linux:
 
 - [Install TensorFlow 2.1.0 with GPU on Ubuntu 18.04](https://github.com/ChiekoN/Documents/wiki/Install-TensorFlow-2.1.0-with-GPU-on-Ubuntu-18.04)
