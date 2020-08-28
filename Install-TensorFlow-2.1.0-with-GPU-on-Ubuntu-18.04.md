@@ -1,9 +1,9 @@
 # Install TensorFlow 2.1.0
-This is a note I wrote when I installed **TensorFlow 2.1.0 with GPU** in my Ubuntu 18.03.
+This is a note I wrote when I installed **TensorFlow 2.1.0 with GPU** in my Ubuntu 18.04.
 
 History:
 
-I previously installed TensorFlow 1.14 with GPU on my Ubuntu, which originally was with kernel 5.0.0. However, TensorFlow 1.14 GPU requires CUDA 10.0, which works on kernel 4.15 on Ubuntu 18.03([Document about this](https://github.com/ChiekoN/Documents/wiki/Install-TensorFlow-GPU-and-other-packages-in-Ubuntu-18.04)). So I had to install:
+I previously installed TensorFlow 1.14 with GPU on my Ubuntu, which originally was with kernel 5.0.0. However, TensorFlow 1.14 GPU requires CUDA 10.0, which works on kernel 4.15 on Ubuntu 18.04([Document about this](https://github.com/ChiekoN/Documents/wiki/Install-TensorFlow-GPU-and-other-packages-in-Ubuntu-18.04)). So I had to install:
 - Kernel 5.0.0 -> 4.15
 - CUDA 10.0 & cuDNN
 - TensorFlow 1.14
@@ -27,7 +27,7 @@ Basic guide: https://www.tensorflow.org/install/gpu
 
   If my Ubuntu is working on the different version of kernel, I have to setup kernel 5.0.0. (In this case, yes I have to)
 
-  About how to install the specific version of kernel in Ubuntu 18.03, see [this doc](https://github.com/ChiekoN/Documents/wiki/Install-TensorFlow-GPU-and-other-packages-in-Ubuntu-18.04#11-kernel-installation).
+  About how to install the specific version of kernel in Ubuntu 18.04, see [this doc](https://github.com/ChiekoN/Documents/wiki/Install-TensorFlow-GPU-and-other-packages-in-Ubuntu-18.04#11-kernel-installation).
 
 ### 2. (Check and install NVIDIA GPU driver)
 
